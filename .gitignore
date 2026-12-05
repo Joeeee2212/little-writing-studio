@@ -1,0 +1,12 @@
+# Local compiled macOS binaries (rebuild via swiftc from *.swift)
+mac_ocr
+mac_phonics
+
+# Private study notes
+METHODOLOGY.md
+
+# OS / Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+*.caf

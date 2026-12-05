@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StorySeed Studio · English Writing Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="confetti-layer" aria-hidden="true"></div>
+  <div id="toast-container" aria-live="polite"></div>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand-btn" id="btn-home-logo" title="Back to Home">
+        <span class="brand-icon">🌱</span>
+        <span class="brand-text">
+          <strong>StorySeed Studio</strong>
+          <small class="zh-sub">英文写作魔法工坊</small>
+        </span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main Worlds">
+        <button class="nav-pill active" data-view="home">
+          <span>🏡</span>
+          <span class="nav-label">Home<em class="zh-inline">首页</em></span>
+        </button>
+        <button class="nav-pill" data-view="wordlab">
+          <span>🚗</span>
+          <span class="nav-label">Word Crash Lab<em class="zh-inline">拼读游乐场</em></span>
+        </button>
+        <button class="nav-pill" data-view="narrative">
+          <span>🍉</span>
+          <span class="nav-label">Seed Story<em class="zh-inline">小故事工坊</em></span>
+        </button>
+        <button class="nav-pill" data-view="teaching">
+          <span>📘</span>
+          <span class="nav-label">Teaching Book<em class="zh-inline">科普教学书</em></span>
+        </button>
+        <button class="nav-pill" data-view="bookshelf">
+          <span>📚</span>
+          <span class="nav-label">My Bookshelf<em class="zh-inline">我的书架</em></span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="pill-btn spelling-fab-top" id="btn-open-helper" title="Spelling & Phonics Helper">
+          <span>🔍</span>
+          <span>Word Helper<em class="zh-inline">拼词帮手</em></span>
+        </button>
+        <button class="pill-btn lang-toggle" id="btn-lang-toggle" title="Toggle Chinese helper hints">
+          <span id="lang-label">EN + 中</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main id="app-main" class="app-main"></main>
+
+  <!-- Floating Spelling & Phonics Helper Drawer -->
+  <div id="helper-backdrop" class="drawer-backdrop hidden"></div>
+  <aside id="spelling-drawer" class="spelling-drawer hidden" aria-label="Spelling & Phonics Helper">
+    <div class="drawer-header">
+      <div>
+        <h2>🔍 Word Helper</h2>
+        <p class="zh-sub">写作卡壳不怕！拉长听音、查高频词或拆块碰撞，勇敢继续写！</p>
+      </div>
+      <button class="icon-close-btn" id="btn-close-helper" aria-label="Close">✕</button>
+    </div>
+
+    <div class="drawer-tabs">
+      <button class="drawer-tab active" data-htab="stretch">🐌 Stretch It<span class="zh-inline">拉长听音</span></button>
+      <button class="drawer-tab" data-htab="snap">⚡ Snap Words<span class="zh-inline">高频词墙</span></button>
+      <button class="drawer-tab" data-htab="parts">🚗 Crash Parts<span class="zh-inline">拆块碰撞</span></button>
+      <button class="drawer-tab" data-htab="steps">💡 6 Steps<span class="zh-inline">六步法</span></button>
+    </div>
+
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <!-- Flip-Page Book Reader Modal -->
+  <div id="reader-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card reader-card" id="reader-modal-content"></div>
+  </div>
+
+  <!-- Freehand Pop-Out Word Drawing Modal -->
+  <div id="popout-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card reader-card" style="max-width:700px;" id="popout-modal-content"></div>
+  </div>
+
+  <!-- Enlarged Picture Lightbox Modal -->
+  <div id="zoom-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card reader-card" style="max-width:860px;" id="zoom-modal-content"></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
